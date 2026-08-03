@@ -1,0 +1,16 @@
+Design thinking:
+Design Thinking is a human-centered approach used to understand user problems, generate innovative solutions, build prototypes, and improve them through testing.
+
+why design thinking:
+we can understand the customer requirement better
+
+Design thinking process:
+          Empathize  (understand user and their problem)                empathy mapping:(four quarants)
+                ↓                                                                        say  : what user say
+          Define(clearly define problem)                                                 think: what user think
+                ↓                                                                        feel : user emotion
+          Ideate(generate possible solution)                                             do   : user action
+                ↓
+          Prototype(Create a sample design before development.)
+                ↓
+          Test(test the application with user)
